@@ -1,0 +1,40 @@
+2026-04-18 12:57:23 INFO  TC_001_AccountRegistrationTest:15 -
+			***** Starting TC001_AccountRegistrationTest  ****
+2026-04-18 12:57:23 DEBUG TC_001_AccountRegistrationTest:16 -
+			This is a debug log message
+2026-04-18 12:57:24 INFO  TC_001_AccountRegistrationTest:21 -
+			Clicked on MyAccount Link..
+2026-04-18 12:57:24 INFO  TC_001_AccountRegistrationTest:24 -
+			Clicked on Register Link..
+2026-04-18 12:57:24 INFO  TC_001_AccountRegistrationTest:28 -
+			Providing customer details...
+2026-04-18 12:57:26 INFO  TC_001_AccountRegistrationTest:40 -
+			Validating expected message..
+2026-04-18 12:57:26 INFO  TC_001_AccountRegistrationTest:47 -
+			Test Passed...
+2026-04-18 12:57:26 INFO  TC_001_AccountRegistrationTest:62 -
+			***** Finished TC001_AccountRegistrationTest *****
+2026-04-18 12:57:28 INFO  TC_002_LoginTest:16 -
+			*******TC_002_LoginTest started*********
+2026-04-18 12:57:30 INFO  TC_002_LoginTest:38 -
+			*******TC_002_LoginTest finished*********
+2026-04-18 13:18:23 INFO  TC_001_AccountRegistrationTest:15 -
+			***** Starting TC001_AccountRegistrationTest  ****
+2026-04-18 13:18:23 DEBUG TC_001_AccountRegistrationTest:16 -
+			This is a debug log message
+2026-04-18 13:18:23 INFO  TC_001_AccountRegistrationTest:21 -
+			Clicked on MyAccount Link..
+2026-04-18 13:18:23 INFO  TC_001_AccountRegistrationTest:24 -
+			Clicked on Register Link..
+2026-04-18 13:18:23 INFO  TC_001_AccountRegistrationTest:28 -
+			Providing customer details...
+2026-04-18 13:18:26 INFO  TC_001_AccountRegistrationTest:40 -
+			Validating expected message..
+2026-04-18 13:18:26 INFO  TC_001_AccountRegistrationTest:47 -
+			Test Passed...
+2026-04-18 13:18:26 INFO  TC_001_AccountRegistrationTest:62 -
+			***** Finished TC001_AccountRegistrationTest *****
+2026-04-18 13:18:28 INFO  TC_002_LoginTest:16 -
+			*******TC_002_LoginTest started*********
+2026-04-18 13:18:31 INFO  TC_002_LoginTest:38 -
+			*******TC_002_LoginTest finished*********
